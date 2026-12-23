@@ -1,0 +1,431 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://www.toyotachemicals.co.in/contact#webpage",
+      "url": "https://www.toyotachemicals.co.in/contact",
+      "name": "Contact Toyota Chemical Industries | Resin Manufacturer Vapi",
+      "description": "Contact Toyota Chemical Industries Pvt. Ltd., ion exchange resin manufacturer in GIDC Vapi. Call +91 90167 11708 or WhatsApp for a same-working-day reply.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.toyotachemicals.co.in/#website"
+      },
+      "about": {
+        "@id": "https://www.toyotachemicals.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://www.toyotachemicals.co.in/contact#vapi-factory"
+      },
+      "breadcrumb": {
+        "@id": "https://www.toyotachemicals.co.in/contact#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://www.toyotachemicals.co.in/images/contact-toyota-chemical-industries-vapi-og.jpg"
+      },
+      "potentialAction": {
+        "@type": "CommunicateAction",
+        "name": "Send an enquiry",
+        "target": "https://www.toyotachemicals.co.in/contact#enquiry"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.toyotachemicals.co.in/contact#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.toyotachemicals.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact Us",
+          "item": "https://www.toyotachemicals.co.in/contact"
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://www.toyotachemicals.co.in/contact#vapi-factory",
+      "name": "Toyota Chemical Industries Pvt. Ltd.",
+      "description": "Ion exchange resin manufacturing plant and technical desk at GIDC Vapi, Gujarat — cation, anion, mixed bed, water softener and specialty resins (AGRION), supplied from 25 litres to bulk.",
+      "url": "https://www.toyotachemicals.co.in/contact",
+      "parentOrganization": {
+        "@id": "https://www.toyotachemicals.co.in/#organization"
+      },
+      "image": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+      "logo": {
+        "@id": "https://www.toyotachemicals.co.in/#logo"
+      },
+      "telephone": "+91-90167-11708",
+      "email": "info@toyotachemicals.co.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+        "addressLocality": "Vapi",
+        "addressRegion": "Gujarat",
+        "postalCode": "396195",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 20.3594162,
+        "longitude": 72.9252245
+      },
+      "hasMap": "https://maps.google.com/?cid=10311074534491060084",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "09:30",
+          "closes": "18:30"
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Vapi"
+        },
+        {
+          "@type": "City",
+          "name": "Valsad"
+        },
+        {
+          "@type": "City",
+          "name": "Daman"
+        },
+        {
+          "@type": "City",
+          "name": "Silvassa"
+        },
+        {
+          "@type": "City",
+          "name": "Surat"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "South Gujarat"
+        },
+        {
+          "@type": "Country",
+          "name": "India"
+        }
+      ],
+      "brand": {
+        "@id": "https://www.toyotachemicals.co.in/#brand"
+      },
+      "foundingDate": "1972",
+      "hasCertification": [
+        {
+          "@type": "Certification",
+          "name": "ISO 9001:2015 — Quality Management System",
+          "certificationStatus": "https://schema.org/CertificationActive"
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 14001:2015 — Environmental Management System",
+          "certificationStatus": "https://schema.org/CertificationActive"
+        }
+      ],
+      "sameAs": [
+        "https://maps.google.com/?cid=10311074534491060084"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.toyotachemicals.co.in/#organization",
+      "name": "Toyota Chemical Industries Pvt. Ltd.",
+      "legalName": "Toyota Chemical Industries Private Limited",
+      "alternateName": [
+        "Toyota Chemicals",
+        "Toyota Chemical Industries",
+        "AGRION"
+      ],
+      "url": "https://www.toyotachemicals.co.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.toyotachemicals.co.in/#logo",
+        "url": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+        "contentUrl": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Toyota Chemical Industries logo"
+      },
+      "image": {
+        "@id": "https://www.toyotachemicals.co.in/#logo"
+      },
+      "description": "Ion exchange resin manufacturer in India since 1972, producing cation, anion, mixed bed, water softener and specialty resins at its own plant in GIDC Vapi, Gujarat. ISO 9001:2015 and ISO 14001:2015 certified.",
+      "slogan": "Ion exchange resin manufacturers in India since 1972",
+      "foundingDate": "1972",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+        "addressLocality": "Vapi",
+        "addressRegion": "Gujarat",
+        "postalCode": "396195",
+        "addressCountry": "IN"
+      },
+      "location": [
+        {
+          "@type": "Place",
+          "name": "Toyota Chemical Industries — Manufacturing Plant, GIDC Vapi",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+            "addressLocality": "Vapi",
+            "addressRegion": "Gujarat",
+            "postalCode": "396195",
+            "addressCountry": "IN"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 20.3594162,
+            "longitude": 72.9252245
+          },
+          "hasMap": "https://maps.google.com/?cid=10311074534491060084",
+          "telephone": "+91-90167-11708"
+        },
+        {
+          "@type": "Place",
+          "name": "Toyota Chemical Industries — Marketing Office, Mumbai",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Extn 1.2, Sidhpura Co-Op Ind. Estate, Galwadi, S.V. Road, Goregaon (W)",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400104",
+            "addressCountry": "IN"
+          },
+          "telephone": "+91-22-4967-8234",
+          "email": "mumbai@toyotachemicals.co.in"
+        }
+      ],
+      "telephone": "+91-90167-11708",
+      "email": "info@toyotachemicals.co.in",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "sales",
+          "telephone": "+91-90167-11708",
+          "email": "info@toyotachemicals.co.in",
+          "areaServed": "IN",
+          "availableLanguage": [
+            "English",
+            "Hindi",
+            "Gujarati"
+          ],
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:30",
+            "closes": "18:30"
+          }
+        },
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "telephone": "+91-22-4967-8234",
+          "email": "mumbai@toyotachemicals.co.in",
+          "areaServed": "IN",
+          "availableLanguage": [
+            "English",
+            "Hindi",
+            "Marathi"
+          ],
+          "hoursAvailable": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "09:30",
+            "closes": "18:30"
+          }
+        }
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Vapi"
+        },
+        {
+          "@type": "City",
+          "name": "Valsad"
+        },
+        {
+          "@type": "City",
+          "name": "Daman"
+        },
+        {
+          "@type": "City",
+          "name": "Silvassa"
+        },
+        {
+          "@type": "City",
+          "name": "Surat"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "South Gujarat"
+        },
+        {
+          "@type": "Country",
+          "name": "India"
+        }
+      ],
+      "hasCertification": [
+        {
+          "@type": "Certification",
+          "name": "ISO 9001:2015 — Quality Management System",
+          "certificationStatus": "https://schema.org/CertificationActive"
+        },
+        {
+          "@type": "Certification",
+          "name": "ISO 14001:2015 — Environmental Management System",
+          "certificationStatus": "https://schema.org/CertificationActive"
+        }
+      ],
+      "knowsAbout": [
+        "Ion exchange resin",
+        "Cation exchange resin",
+        "Anion exchange resin",
+        "Mixed bed resin",
+        "Water softener resin",
+        "DM plant resin",
+        "Demineralisation",
+        "Condensate polishing",
+        "Dealkalisation",
+        "Boiler feed water treatment",
+        "Industrial water treatment"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Ion exchange resins",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "Cation Exchange Resins",
+            "url": "https://www.toyotachemicals.co.in/products/cation-exchange-resins"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Anion Exchange Resins",
+            "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Mixed Bed Resins",
+            "url": "https://www.toyotachemicals.co.in/products/mixed-bed-resins"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Water Softener Resins",
+            "url": "https://www.toyotachemicals.co.in/products/water-softener-resins"
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "Specialty Resins",
+            "url": "https://www.toyotachemicals.co.in/products/specialty-resins"
+          }
+        ]
+      },
+      "sameAs": [
+        "https://in.linkedin.com/company/toyota-chemical-industries-pvt-ltd",
+        "https://maps.google.com/?cid=10311074534491060084"
+      ]
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.toyotachemicals.co.in/#brand",
+      "name": "AGRION"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.toyotachemicals.co.in/#website",
+      "url": "https://www.toyotachemicals.co.in/",
+      "name": "Toyota Chemical Industries",
+      "publisher": {
+        "@id": "https://www.toyotachemicals.co.in/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.toyotachemicals.co.in/contact#faq",
+      "isPartOf": {
+        "@id": "https://www.toyotachemicals.co.in/contact#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the minimum order quantity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our minimum order quantity is 25 litres, and we supply from 25 litres up to bulk quantities with no upper limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly will I get a response?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We reply to enquiries by email or WhatsApp, usually the same working day. Once a grade is confirmed, typical time from enquiry to dispatch is about a week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you match the resin I currently run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Send the grade and operating conditions you run today and we will confirm the matching Toyota grade and attach its technical data sheet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide a technical data sheet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every grade is supplied with a technical data sheet covering bead size, total exchange capacity, sieve analysis and operating limits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you deliver, or do I collect from the plant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both. We deliver to your plant, or you can collect from the factory at GIDC Vapi — whichever suits you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vapi, Valsad, Daman, Silvassa, Surat and South Gujarat, and we supply to plants across India."
+          }
+        }
+      ]
+    }
+  ]
+}

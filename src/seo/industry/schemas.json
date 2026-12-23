@@ -1,0 +1,1937 @@
+{
+  "/industries": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://www.toyotachemicals.co.in/industries#webpage",
+        "url": "https://www.toyotachemicals.co.in/industries",
+        "name": "Ion Exchange Resins by Industry | Toyota Chemical Industries",
+        "description": "Toyota Chemical Industries Pvt. Ltd. — ion exchange resins for power, sugar, textile, chemical, paper and food & beverage plants. Made in GIDC Vapi since 1972.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/#website"
+        },
+        "about": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://www.toyotachemicals.co.in/industries#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://www.toyotachemicals.co.in/industries#industries"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.toyotachemicals.co.in/industries#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.toyotachemicals.co.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://www.toyotachemicals.co.in/industries"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.toyotachemicals.co.in/industries#industries",
+        "name": "Industries served with ion exchange resins",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "WebPage",
+              "@id": "https://www.toyotachemicals.co.in/industries/power-thermal-plants#webpage",
+              "name": "Power / Thermal Plants",
+              "url": "https://www.toyotachemicals.co.in/industries/power-thermal-plants",
+              "description": "Boiler feed softening, demineralisation, dealkalisation and condensate polishing.",
+              "image": "https://www.toyotachemicals.co.in/images/power-thermal-plant-water-treatment.webp"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "WebPage",
+              "@id": "https://www.toyotachemicals.co.in/industries/sugar-processing#webpage",
+              "name": "Sugar Processing",
+              "url": "https://www.toyotachemicals.co.in/industries/sugar-processing",
+              "description": "Liquor decolourisation, softening and demineralisation for cane and refined sugar.",
+              "image": "https://www.toyotachemicals.co.in/images/sugar-processing-ion-exchange.webp"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "WebPage",
+              "@id": "https://www.toyotachemicals.co.in/industries/textile-dye#webpage",
+              "name": "Textile & Dye",
+              "url": "https://www.toyotachemicals.co.in/industries/textile-dye",
+              "description": "Soft water for consistent dyeing, demineralised boiler feed and effluent colour removal.",
+              "image": "https://www.toyotachemicals.co.in/images/textile-dye-water-treatment.webp"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "WebPage",
+              "@id": "https://www.toyotachemicals.co.in/industries/chemical-intermediates#webpage",
+              "name": "Chemical & Intermediates",
+              "url": "https://www.toyotachemicals.co.in/industries/chemical-intermediates",
+              "description": "Process demineralisation, softening, heavy-metal removal and ZLD.",
+              "image": "https://www.toyotachemicals.co.in/images/chemical-intermediates-process-water.webp"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "WebPage",
+              "@id": "https://www.toyotachemicals.co.in/industries/paper-pulp#webpage",
+              "name": "Paper & Pulp",
+              "url": "https://www.toyotachemicals.co.in/industries/paper-pulp",
+              "description": "Process water softening, demineralisation and condensate polishing.",
+              "image": "https://www.toyotachemicals.co.in/images/paper-pulp-mill-water-treatment.webp"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "WebPage",
+              "@id": "https://www.toyotachemicals.co.in/industries/food-beverage#webpage",
+              "name": "Food & Beverage",
+              "url": "https://www.toyotachemicals.co.in/industries/food-beverage",
+              "description": "Softening, demineralisation, decolourisation and polishing for food and beverage water.",
+              "image": "https://www.toyotachemicals.co.in/images/food-beverage-process-water.webp"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.toyotachemicals.co.in/#website",
+        "url": "https://www.toyotachemicals.co.in/",
+        "name": "Toyota Chemical Industries",
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.toyotachemicals.co.in/#organization",
+        "name": "Toyota Chemical Industries Pvt. Ltd.",
+        "alternateName": [
+          "Toyota Chemicals",
+          "Toyota Chemical Industries"
+        ],
+        "url": "https://www.toyotachemicals.co.in/",
+        "logo": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+        "foundingDate": "1972",
+        "brand": {
+          "@type": "Brand",
+          "name": "AGRION"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+          "addressLocality": "Vapi",
+          "addressRegion": "Gujarat",
+          "postalCode": "396195",
+          "addressCountry": "IN"
+        },
+        "telephone": "+91-90167-11708",
+        "email": "info@toyotachemicals.co.in",
+        "hasCertification": [
+          {
+            "@type": "Certification",
+            "name": "ISO 9001:2015 — Quality Management System"
+          },
+          {
+            "@type": "Certification",
+            "name": "ISO 14001:2015 — Environmental Management System"
+          }
+        ],
+        "sameAs": [
+          "https://in.linkedin.com/company/toyota-chemical-industries-pvt-ltd",
+          "https://maps.google.com/?cid=10311074534491060084"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://www.toyotachemicals.co.in/industries#faq",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/industries#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which industries use ion exchange resins?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Power and thermal plants, sugar processing, textile and dye, chemical and intermediates, paper and pulp, and food and beverage are the largest users — for boiler feed, process water, decolourisation, polishing and effluent treatment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does each industry need a different resin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The chemistry is the same — cation, anion and mixed bed — but each sector’s water problem differs: hardness in textile dyeing, silica in high-pressure boilers, colour in sugar liquor, metals in chemical effluent. The grade is matched to that problem and to your feedwater."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which resin does a power plant need?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Typically softening and dealkalisation for make-up, a cation–anion DM train with a Type 1 strong base anion for silica removal, and a mixed bed for condensate polishing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you supply resins for textile and chemical units in the Vapi–Daman–Silvassa belt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Our plant is in GIDC Vapi, so we supply textile, dye, chemical and process plants across Vapi, Valsad, Daman, Silvassa and Surat with short lead times — 25 litres to bulk, delivered or collected."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can one supplier cover every water duty in my plant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Toyota Chemical Industries manufactures the full cation, anion, mixed bed and specialty range at our ISO 9001:2015 and ISO 14001:2015 plant, with a technical data sheet for every grade."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/chemicalindustries": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/chemicalindustries#webpage",
+        "url": "https://www.toyotachemicals.co.in/industries/chemicalindustries",
+        "name": "Chemical Industry Ion Exchange Resin | Toyota Chemical Industries",
+        "description": "Toyota Chemical Industries Pvt. Ltd. — ion exchange resins for chemical plants: process DM, softening, heavy-metal removal & ZLD. Made in GIDC Vapi since 1972.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/#website"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Chemical industry water treatment"
+          },
+          {
+            "@type": "Thing",
+            "name": "Chemical and intermediates manufacturing"
+          }
+        ],
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Chemical and intermediates manufacturers"
+        },
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://www.toyotachemicals.co.in/industries/chemicalindustries#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://www.toyotachemicals.co.in/industries/chemicalindustries#treatment-train"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.toyotachemicals.co.in/images/chemical-industry-ion-exchange-resin-plant.webp",
+          "caption": "Chemical and intermediates manufacturing plant using ion exchange resins"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.toyotachemicals.co.in/industries/chemicalindustries#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.toyotachemicals.co.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://www.toyotachemicals.co.in/industries"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Chemical & Intermediates",
+            "item": "https://www.toyotachemicals.co.in/industries/chemicalindustries"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.toyotachemicals.co.in/industries/chemicalindustries#treatment-train",
+        "name": "Chemical-plant water problems and the AGRION resin for each",
+        "numberOfItems": 7,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Dissolved ions in process & reaction water — Two-bed demineralisation delivers low-conductivity water for reactions, formulations and rinsing.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "name": "AGRION C-100 H",
+              "url": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "category": "Cation exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Dissolved ions in process & reaction water — Two-bed demineralisation delivers low-conductivity water for reactions, formulations and rinsing.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "name": "AGRION A-400",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Hardness scaling utilities & boilers — Sodium-cycle softening protects boilers, cooling systems and utility equipment from scale.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "name": "AGRION C-80",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Heavy metals in effluent / ZLD requirement — Macroporous strong acid cation and chelating resins remove heavy metals and support metal recovery and ZLD.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-mp",
+              "name": "AGRION C-100 MP",
+              "url": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-mp",
+              "category": "Cation exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Heavy metals in effluent / ZLD requirement — Macroporous strong acid cation and chelating resins remove heavy metals and support metal recovery and ZLD.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/specialty-resins#chelating-resins",
+              "name": "Chelating Resins",
+              "url": "https://www.toyotachemicals.co.in/products/specialty-resins#chelating-resins",
+              "category": "Specialty ion exchange resin"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Organics affecting product or downstream resin — Macroporous and weak base anion resins remove organics and protect strong-base beds from fouling.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "name": "AGRION A-650 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Organics affecting product or downstream resin — Macroporous and weak base anion resins remove organics and protect strong-base beds from fouling.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "name": "AGRION A-600 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "Brand",
+        "@id": "https://www.toyotachemicals.co.in/#brand",
+        "name": "AGRION"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.toyotachemicals.co.in/#website",
+        "url": "https://www.toyotachemicals.co.in/",
+        "name": "Toyota Chemical Industries",
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.toyotachemicals.co.in/#organization",
+        "name": "Toyota Chemical Industries Pvt. Ltd.",
+        "alternateName": [
+          "Toyota Chemicals",
+          "Toyota Chemical Industries"
+        ],
+        "url": "https://www.toyotachemicals.co.in/",
+        "logo": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+        "foundingDate": "1972",
+        "brand": {
+          "@id": "https://www.toyotachemicals.co.in/#brand"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+          "addressLocality": "Vapi",
+          "addressRegion": "Gujarat",
+          "postalCode": "396195",
+          "addressCountry": "IN"
+        },
+        "telephone": "+91-90167-11708",
+        "email": "info@toyotachemicals.co.in",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Vapi"
+          },
+          {
+            "@type": "City",
+            "name": "Valsad"
+          },
+          {
+            "@type": "City",
+            "name": "Daman"
+          },
+          {
+            "@type": "City",
+            "name": "Silvassa"
+          },
+          {
+            "@type": "City",
+            "name": "Surat"
+          },
+          {
+            "@type": "Country",
+            "name": "India"
+          }
+        ],
+        "hasCertification": [
+          {
+            "@type": "Certification",
+            "name": "ISO 9001:2015 — Quality Management System"
+          },
+          {
+            "@type": "Certification",
+            "name": "ISO 14001:2015 — Environmental Management System"
+          }
+        ],
+        "sameAs": [
+          "https://in.linkedin.com/company/toyota-chemical-industries-pvt-ltd",
+          "https://maps.google.com/?cid=10311074534491060084"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/chemicalindustries#faq",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/industries/chemicalindustries#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which resins are used for chemical plant water treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two-bed demineralisation (AGRION C-100 H + A-400) for process water, sodium-cycle softening (AGRION C-80) for utilities, and macroporous or chelating grades for heavy-metal removal and ZLD."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which resin removes heavy metals from effluent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A macroporous strong acid cation such as AGRION C-100 MP, and where selectivity against a high salt background is needed, a chelating resin from our specialty range."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you supply resins for zero liquid discharge (ZLD)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — macroporous cation and chelating resins are used in ZLD and metal-recovery trains. Share your stream chemistry and we’ll advise the grade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you supply an application-specific or custom grade?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For selective metal removal and unusual duties we supply specialty chelating and indicator resins to the application — tell us your process and target."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you match the resin our chemical plant currently runs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In most cases yes. Match on resin type, ionic form, capacity and bead size, or share your datasheet, and we’ll confirm the equivalent."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/food-beverage-industries": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/food-beverage-industries#webpage",
+        "url": "https://www.toyotachemicals.co.in/industries/food-beverage-industries",
+        "name": "Food & Beverage Ion Exchange Resin | Toyota Chemical Industries",
+        "description": "Toyota Chemical Industries Pvt. Ltd. — ion exchange resins for food & beverage: softening, demineralisation, decolourisation & polishing. Made in GIDC Vapi.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/#website"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Food and beverage process water treatment"
+          },
+          {
+            "@type": "Thing",
+            "name": "Sweetener and juice decolourisation"
+          }
+        ],
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Food and beverage manufacturers"
+        },
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://www.toyotachemicals.co.in/industries/food-beverage-industries#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://www.toyotachemicals.co.in/industries/food-beverage-industries#treatment-train"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.toyotachemicals.co.in/images/food-beverage-ion-exchange-resin-bottling-line.webp",
+          "caption": "Beverage bottling line using ion exchange resin-treated process water"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.toyotachemicals.co.in/industries/food-beverage-industries#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.toyotachemicals.co.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://www.toyotachemicals.co.in/industries"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Food & Beverage",
+            "item": "https://www.toyotachemicals.co.in/industries/food-beverage-industries"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.toyotachemicals.co.in/industries/food-beverage-industries#treatment-train",
+        "name": "Food & beverage water problems and the AGRION resin for each",
+        "numberOfItems": 7,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Hardness in process & utility water — Sodium-cycle softening removes calcium and magnesium, preventing scale.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "name": "AGRION C-80",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Hardness in process & utility water — Sodium-cycle softening removes calcium and magnesium, preventing scale.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-60",
+              "name": "AGRION C-60",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-60",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Dissolved ions in beverage & process water — Two-bed demineralisation delivers low-conductivity water for beverage make-up, steam and process duty.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "name": "AGRION C-100 H",
+              "url": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "category": "Cation exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dissolved ions in beverage & process water — Two-bed demineralisation delivers low-conductivity water for beverage make-up, steam and process duty.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "name": "AGRION A-400",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Colour in sweeteners & juices — Macroporous and weak base anion resins remove colour and organics from syrups and juices.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "name": "AGRION A-600 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Colour in sweeteners & juices — Macroporous and weak base anion resins remove colour and organics from syrups and juices.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "name": "AGRION A-650 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Final polishing to high-purity water — A mixed bed polishes demineralised water to very low conductivity.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/mixed-bed-resins#mb-1151",
+              "name": "AGRION MB-1151",
+              "url": "https://www.toyotachemicals.co.in/products/mixed-bed-resins#mb-1151",
+              "category": "Mixed bed ion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "Brand",
+        "@id": "https://www.toyotachemicals.co.in/#brand",
+        "name": "AGRION"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.toyotachemicals.co.in/#website",
+        "url": "https://www.toyotachemicals.co.in/",
+        "name": "Toyota Chemical Industries",
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.toyotachemicals.co.in/#organization",
+        "name": "Toyota Chemical Industries Pvt. Ltd.",
+        "alternateName": [
+          "Toyota Chemicals",
+          "Toyota Chemical Industries"
+        ],
+        "url": "https://www.toyotachemicals.co.in/",
+        "logo": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+        "foundingDate": "1972",
+        "brand": {
+          "@id": "https://www.toyotachemicals.co.in/#brand"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+          "addressLocality": "Vapi",
+          "addressRegion": "Gujarat",
+          "postalCode": "396195",
+          "addressCountry": "IN"
+        },
+        "telephone": "+91-90167-11708",
+        "email": "info@toyotachemicals.co.in",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Vapi"
+          },
+          {
+            "@type": "City",
+            "name": "Valsad"
+          },
+          {
+            "@type": "City",
+            "name": "Daman"
+          },
+          {
+            "@type": "City",
+            "name": "Silvassa"
+          },
+          {
+            "@type": "City",
+            "name": "Surat"
+          },
+          {
+            "@type": "Country",
+            "name": "India"
+          }
+        ],
+        "hasCertification": [
+          {
+            "@type": "Certification",
+            "name": "ISO 9001:2015 — Quality Management System"
+          },
+          {
+            "@type": "Certification",
+            "name": "ISO 14001:2015 — Environmental Management System"
+          }
+        ],
+        "sameAs": [
+          "https://in.linkedin.com/company/toyota-chemical-industries-pvt-ltd",
+          "https://maps.google.com/?cid=10311074534491060084"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/food-beverage-industries#faq",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/industries/food-beverage-industries#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you supply food grade ion exchange resin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We supply the softening, demineralisation, decolourisation and polishing resins used in food and beverage water treatment. For direct food-contact or food-grade compliance requirements, we confirm suitability for your specific application on enquiry — tell us your requirement."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which resins are used in beverage water treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sodium-cycle softening (AGRION C-80 / C-60), two-bed demineralisation (AGRION C-100 H + A-400) for low-conductivity make-up water, and a mixed bed (AGRION MB-1151) for final polishing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which resin decolourises sweeteners and juices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Macroporous and weak base anion resins such as AGRION A-600 MP and A-650 MP remove colour and organics from sweetener syrups and juices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you match the resin our food or beverage plant currently runs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In most cases yes. Match on resin type, ionic form, capacity and bead size, or share your datasheet, and we’ll confirm the equivalent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What order sizes do you supply?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From 25 litres to bulk with no upper limit — from a trial charge through to full vessel changes."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/paper-pulp-industries": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries#webpage",
+        "url": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries",
+        "name": "Paper & Pulp Ion Exchange Resin | Toyota Chemical Industries",
+        "description": "Toyota Chemical Industries Pvt. Ltd. — ion exchange resins for paper & pulp mills: process softening, boiler feed DM & condensate polishing. Made in GIDC Vapi.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/#website"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Paper and pulp industry water treatment"
+          },
+          {
+            "@type": "Thing",
+            "name": "Boiler feed and condensate polishing in paper and pulp mills"
+          }
+        ],
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Paper and pulp mills"
+        },
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries#treatment-train"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.toyotachemicals.co.in/images/paper-pulp-mill-ion-exchange-resin.webp",
+          "caption": "Paper and pulp mill using ion exchange resins for process water and boiler feed"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.toyotachemicals.co.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://www.toyotachemicals.co.in/industries"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Paper & Pulp",
+            "item": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries#treatment-train",
+        "name": "Paper & pulp mill water problems and the AGRION resin for each",
+        "numberOfItems": 7,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Hardness scaling process & boiler water — Sodium-cycle softening removes calcium and magnesium and prevents scale.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "name": "AGRION C-80",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Hardness scaling process & boiler water — Sodium-cycle softening removes calcium and magnesium and prevents scale.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-60",
+              "name": "AGRION C-60",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-60",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Dissolved solids in boiler feed water — Two-bed demineralisation strips dissolved salts and silica to protect boilers and stabilise steam supply.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "name": "AGRION C-100 H",
+              "url": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "category": "Cation exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dissolved solids in boiler feed water — Two-bed demineralisation strips dissolved salts and silica to protect boilers and stabilise steam supply.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "name": "AGRION A-400",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Condensate return degrading feedwater — A mixed bed polishes returning condensate to low conductivity.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/mixed-bed-resins#mb-1151",
+              "name": "AGRION MB-1151",
+              "url": "https://www.toyotachemicals.co.in/products/mixed-bed-resins#mb-1151",
+              "category": "Mixed bed ion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Organics in process water & effluent — Macroporous and weak base anion resins remove organics and support effluent treatment.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "name": "AGRION A-650 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "name": "Organics in process water & effluent — Macroporous and weak base anion resins remove organics and support effluent treatment.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "name": "AGRION A-600 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "Brand",
+        "@id": "https://www.toyotachemicals.co.in/#brand",
+        "name": "AGRION"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.toyotachemicals.co.in/#website",
+        "url": "https://www.toyotachemicals.co.in/",
+        "name": "Toyota Chemical Industries",
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.toyotachemicals.co.in/#organization",
+        "name": "Toyota Chemical Industries Pvt. Ltd.",
+        "alternateName": [
+          "Toyota Chemicals",
+          "Toyota Chemical Industries"
+        ],
+        "url": "https://www.toyotachemicals.co.in/",
+        "logo": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+        "foundingDate": "1972",
+        "brand": {
+          "@id": "https://www.toyotachemicals.co.in/#brand"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+          "addressLocality": "Vapi",
+          "addressRegion": "Gujarat",
+          "postalCode": "396195",
+          "addressCountry": "IN"
+        },
+        "telephone": "+91-90167-11708",
+        "email": "info@toyotachemicals.co.in",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Vapi"
+          },
+          {
+            "@type": "City",
+            "name": "Valsad"
+          },
+          {
+            "@type": "City",
+            "name": "Daman"
+          },
+          {
+            "@type": "City",
+            "name": "Silvassa"
+          },
+          {
+            "@type": "City",
+            "name": "Surat"
+          },
+          {
+            "@type": "Country",
+            "name": "India"
+          }
+        ],
+        "hasCertification": [
+          {
+            "@type": "Certification",
+            "name": "ISO 9001:2015 — Quality Management System"
+          },
+          {
+            "@type": "Certification",
+            "name": "ISO 14001:2015 — Environmental Management System"
+          }
+        ],
+        "sameAs": [
+          "https://in.linkedin.com/company/toyota-chemical-industries-pvt-ltd",
+          "https://maps.google.com/?cid=10311074534491060084"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries#faq",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/industries/paper-pulp-industries#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which ion exchange resins are used in a paper mill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sodium-cycle softening (AGRION C-80 / C-60) for process and boiler water, two-bed demineralisation (AGRION C-100 H + A-400) for boiler feed, and a mixed bed (AGRION MB-1151) for condensate polishing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you supply resin for condensate polishing in paper mills?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — AGRION MB-1151 mixed bed polishes returning condensate to low conductivity, protecting the boiler and steam cycle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ion exchange help with process water organics?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Macroporous and weak base anion resins such as AGRION A-600 MP and A-650 MP remove organics from process water and support effluent treatment."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you supply continuously for a round-the-clock mill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — from 25 litres to bulk with no upper limit, with dependable supply for continuous operation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you match the resin our paper mill currently runs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In most cases yes. Match on resin type, ionic form, capacity and bead size, or share your datasheet, and we’ll confirm the equivalent."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/suger-refinery-industries": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries#webpage",
+        "url": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries",
+        "name": "Sugar Refining Ion Exchange Resin | Toyota Chemical Industries",
+        "description": "Toyota Chemical Industries Pvt. Ltd. — ion exchange resin for sugar refining & processing: liquor decolourisation, softening & DM. Made in GIDC Vapi since 1972.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/#website"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Sugar refining"
+          },
+          {
+            "@type": "Thing",
+            "name": "Sugar liquor decolourisation"
+          },
+          {
+            "@type": "Thing",
+            "name": "Sugar plant boiler and process water treatment"
+          }
+        ],
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Sugar mills and sugar refineries"
+        },
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries#treatment-train"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.toyotachemicals.co.in/images/sugar-refinery-ion-exchange-resin.webp",
+          "caption": "Sugar factory using ion exchange resins for liquor decolourisation and process water"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.toyotachemicals.co.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://www.toyotachemicals.co.in/industries"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Sugar Processing & Refining",
+            "item": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries#treatment-train",
+        "name": "Sugar-plant water and liquor problems and the AGRION resin for each",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Colour bodies lowering sugar quality & yield — Macroporous strong base anion resin adsorbs colour bodies from sugar liquor and regenerates cleanly.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "name": "AGRION A-600 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Hardness scaling boilers & evaporators — Sodium-cycle softening prevents scale in boilers and evaporators.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "name": "AGRION C-80",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Hardness scaling boilers & evaporators — Sodium-cycle softening prevents scale in boilers and evaporators.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-60",
+              "name": "AGRION C-60",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-60",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Dissolved ions in process & condensate water — Two-bed demineralisation strips dissolved salts and silica and protects the steam cycle.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "name": "AGRION C-100 H",
+              "url": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "category": "Cation exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Dissolved ions in process & condensate water — Two-bed demineralisation strips dissolved salts and silica and protects the steam cycle.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "name": "AGRION A-400",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Organic load fouling downstream resin — A macroporous weak base anion resin scavenges organics ahead of the strong-base bed.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "name": "AGRION A-650 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "Brand",
+        "@id": "https://www.toyotachemicals.co.in/#brand",
+        "name": "AGRION"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.toyotachemicals.co.in/#website",
+        "url": "https://www.toyotachemicals.co.in/",
+        "name": "Toyota Chemical Industries",
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.toyotachemicals.co.in/#organization",
+        "name": "Toyota Chemical Industries Pvt. Ltd.",
+        "alternateName": [
+          "Toyota Chemicals",
+          "Toyota Chemical Industries"
+        ],
+        "url": "https://www.toyotachemicals.co.in/",
+        "logo": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+        "foundingDate": "1972",
+        "brand": {
+          "@id": "https://www.toyotachemicals.co.in/#brand"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+          "addressLocality": "Vapi",
+          "addressRegion": "Gujarat",
+          "postalCode": "396195",
+          "addressCountry": "IN"
+        },
+        "telephone": "+91-90167-11708",
+        "email": "info@toyotachemicals.co.in",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Vapi"
+          },
+          {
+            "@type": "City",
+            "name": "Valsad"
+          },
+          {
+            "@type": "City",
+            "name": "Daman"
+          },
+          {
+            "@type": "City",
+            "name": "Silvassa"
+          },
+          {
+            "@type": "City",
+            "name": "Surat"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "South Gujarat"
+          },
+          {
+            "@type": "Country",
+            "name": "India"
+          }
+        ],
+        "hasCertification": [
+          {
+            "@type": "Certification",
+            "name": "ISO 9001:2015 — Quality Management System"
+          },
+          {
+            "@type": "Certification",
+            "name": "ISO 14001:2015 — Environmental Management System"
+          }
+        ],
+        "sameAs": [
+          "https://in.linkedin.com/company/toyota-chemical-industries-pvt-ltd",
+          "https://maps.google.com/?cid=10311074534491060084"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries#faq",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/industries/suger-refinery-industries#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which resin is used for sugar decolourisation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A macroporous strong base anion resin such as AGRION A-600 MP adsorbs colour bodies from sugar liquor, improving product colour and refining yield."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which resins treat sugar-plant process and boiler water?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sodium-cycle softening (AGRION C-80 / C-60) for boilers and evaporators, and two-bed demineralisation (AGRION C-100 H + A-400) for low-conductivity process water."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do macroporous resins resist organic fouling?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The macroporous structure of grades like AGRION A-600 MP and the weak base A-650 MP resists organic fouling and regenerates more cleanly than gel resins in colour-heavy duty."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you match the decolourisation resin we currently use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In most cases yes. Share the functional type, duty and your current datasheet and we’ll confirm the equivalent AGRION grade."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What order sizes do you supply for a sugar plant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From 25 litres to bulk with no upper limit — from a trial charge through to full vessel changes for the season."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/textile-industries": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/textile-industries#webpage",
+        "url": "https://www.toyotachemicals.co.in/industries/textile-industries",
+        "name": "Textile & Dye Ion Exchange Resin | Toyota Chemical Industries",
+        "description": "Toyota Chemical Industries Pvt. Ltd. — ion exchange resin for textile & dye: soft water for dyeing, boiler feed DM & effluent colour removal. Made in GIDC Vapi.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/#website"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Textile and dye industry water treatment"
+          },
+          {
+            "@type": "Thing",
+            "name": "Dyehouse soft water"
+          },
+          {
+            "@type": "Thing",
+            "name": "Dyehouse effluent colour removal"
+          }
+        ],
+        "audience": {
+          "@type": "BusinessAudience",
+          "audienceType": "Textile processing, dyeing and dyestuff units"
+        },
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://www.toyotachemicals.co.in/industries/textile-industries#breadcrumb"
+        },
+        "mainEntity": {
+          "@id": "https://www.toyotachemicals.co.in/industries/textile-industries#treatment-train"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://www.toyotachemicals.co.in/images/textile-dye-ion-exchange-resin.webp",
+          "caption": "Textile and dye unit using ion exchange resin for soft dyeing water"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.toyotachemicals.co.in/industries/textile-industries#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.toyotachemicals.co.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://www.toyotachemicals.co.in/industries"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Textile & Dye",
+            "item": "https://www.toyotachemicals.co.in/industries/textile-industries"
+          }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.toyotachemicals.co.in/industries/textile-industries#treatment-train",
+        "name": "Textile and dye water problems and the AGRION resin for each",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Hardness causing uneven dyeing & spotting — Sodium-cycle softening removes calcium and magnesium so dye uptake is even and repeatable.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "name": "AGRION C-80",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-80",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Hardness causing uneven dyeing & spotting — Sodium-cycle softening removes calcium and magnesium so dye uptake is even and repeatable.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-60",
+              "name": "AGRION C-60",
+              "url": "https://www.toyotachemicals.co.in/products/water-softener-resins#c-60",
+              "category": "Water softener resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Scale in boilers & heat-setting equipment — Demineralised boiler feed protects high-pressure boilers and heat-setting equipment from scale and carry-over.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "name": "AGRION C-100 H",
+              "url": "https://www.toyotachemicals.co.in/products/cation-exchange-resins#c-100-h",
+              "category": "Cation exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Scale in boilers & heat-setting equipment — Demineralised boiler feed protects high-pressure boilers and heat-setting equipment from scale and carry-over.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "name": "AGRION A-400",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-400",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "name": "Colour & organics in dyehouse effluent — Macroporous and weak base anion resins help strip residual colour and organics from effluent.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "name": "AGRION A-600 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-600-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "name": "Colour & organics in dyehouse effluent — Macroporous and weak base anion resins help strip residual colour and organics from effluent.",
+            "item": {
+              "@type": "Product",
+              "@id": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "name": "AGRION A-650 MP",
+              "url": "https://www.toyotachemicals.co.in/products/anion-exchange-resins#a-650-mp",
+              "category": "Anion exchange resin",
+              "brand": {
+                "@id": "https://www.toyotachemicals.co.in/#brand"
+              },
+              "manufacturer": {
+                "@id": "https://www.toyotachemicals.co.in/#organization"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "Brand",
+        "@id": "https://www.toyotachemicals.co.in/#brand",
+        "name": "AGRION"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.toyotachemicals.co.in/#website",
+        "url": "https://www.toyotachemicals.co.in/",
+        "name": "Toyota Chemical Industries",
+        "publisher": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.toyotachemicals.co.in/#organization",
+        "name": "Toyota Chemical Industries Pvt. Ltd.",
+        "alternateName": [
+          "Toyota Chemicals",
+          "Toyota Chemical Industries"
+        ],
+        "url": "https://www.toyotachemicals.co.in/",
+        "logo": "https://www.toyotachemicals.co.in/images/toyota-chemical-industries-logo-512.png",
+        "foundingDate": "1972",
+        "brand": {
+          "@id": "https://www.toyotachemicals.co.in/#brand"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Plot No. 100, Vapi–Silvassa Road, GIDC",
+          "addressLocality": "Vapi",
+          "addressRegion": "Gujarat",
+          "postalCode": "396195",
+          "addressCountry": "IN"
+        },
+        "telephone": "+91-90167-11708",
+        "email": "info@toyotachemicals.co.in",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Vapi"
+          },
+          {
+            "@type": "City",
+            "name": "Valsad"
+          },
+          {
+            "@type": "City",
+            "name": "Daman"
+          },
+          {
+            "@type": "City",
+            "name": "Silvassa"
+          },
+          {
+            "@type": "City",
+            "name": "Surat"
+          },
+          {
+            "@type": "Country",
+            "name": "India"
+          }
+        ],
+        "hasCertification": [
+          {
+            "@type": "Certification",
+            "name": "ISO 9001:2015 — Quality Management System"
+          },
+          {
+            "@type": "Certification",
+            "name": "ISO 14001:2015 — Environmental Management System"
+          }
+        ],
+        "sameAs": [
+          "https://in.linkedin.com/company/toyota-chemical-industries-pvt-ltd",
+          "https://maps.google.com/?cid=10311074534491060084"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/textile-industries#faq",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/industries/textile-industries#webpage"
+        },
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which resin gives consistent soft water for dyeing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A sodium-form strong acid cation softener such as AGRION C-80 (or C-60 for standard duty) removes hardness so dye uptake is even and repeatable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which resins treat boiler feed water in a textile plant?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Two-bed demineralisation with AGRION C-100 H and A-400 protects high-pressure boilers and heat- setting equipment from scale and carry-over."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ion exchange help with dyehouse effluent colour?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Macroporous and weak base anion resins such as AGRION A-600 MP and A-650 MP help strip residual colour and organics as part of an effluent treatment or recovery train."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you supply enough volume for a full mill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — from 25 litres to bulk with no upper limit, suitable for a trial charge through to full vessel changes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you match the softener resin our mill currently runs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In most cases yes. Match on ionic form, capacity and bead size and an AGRION grade drops into your softener. Send your current grade or datasheet and we’ll confirm the equivalent."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/industries/power-thermal-industries": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.toyotachemicals.co.in/industries/power-thermal-industries#webpage",
+        "url": "https://www.toyotachemicals.co.in/industries/power-thermal-industries",
+        "name": "Resin for Power Plant Water Treatment | Toyota Chemical Industries",
+        "isPartOf": {
+          "@id": "https://www.toyotachemicals.co.in/#website"
+        },
+        "about": {
+          "@id": "https://www.toyotachemicals.co.in/#organization"
+        },
+        "inLanguage": "en-IN"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.toyotachemicals.co.in/#organization",
+        "name": "Toyota Chemical Industries Pvt. Ltd.",
+        "url": "https://www.toyotachemicals.co.in/",
+        "foundingDate": "1972"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.toyotachemicals.co.in/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Industries",
+            "item": "https://www.toyotachemicals.co.in/industries"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Power / Thermal Plants",
+            "item": "https://www.toyotachemicals.co.in/industries/power-thermal-industries"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Which ion exchange resins are used in power plant water treatment?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A softener for make-up water, a two-bed demineraliser (strong acid cation + Type 1 strong base anion) for boiler feed, often a weak acid cation for dealkalisation, and a mixed bed for condensate polishing. Toyota supplies all of these."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which resin removes silica for high-pressure boilers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A Type 1 strong base anion resin such as AGRION A-400 gives the high silica and CO2 removal that high-pressure boilers need to protect turbine blades."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you supply resin for condensate polishing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes - AGRION MB-1151 mixed bed polishes returning condensate to very low conductivity, removing corrosion products and dissolved ions before they reach the boiler."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can a weak acid cation resin reduce our regenerant cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. AGRION WC-50 ahead of the strong-acid bed removes alkalinity-linked hardness first, cutting acid consumption in the demineralisation train."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you match the resin our power plant currently runs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In most cases yes. Match on resin type, ionic form, capacity and bead size and an AGRION grade drops into the same duty. Send your current grade or datasheet and we'll confirm the equivalent."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

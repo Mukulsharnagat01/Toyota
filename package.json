@@ -1,0 +1,23 @@
+{
+  "name": "toyota-chemicals-next",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "oxlint",
+    "check:urls": "node scripts/check-canonical-urls.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "tailwindcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "oxlint": "^1.81.0"
+  }
+}
