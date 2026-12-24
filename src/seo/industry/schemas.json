@@ -1903,7 +1903,7 @@
             "name": "Which resin removes silica for high-pressure boilers?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A Type 1 strong base anion resin such as AGRION A-400 gives the high silica and CO2 removal that high-pressure boilers need to protect turbine blades."
+              "text": "A Type 1 strong base anion resin such as AGRION A-400 gives the high silica and CO₂ removal that high-pressure boilers need to protect turbine blades."
             }
           },
           {
@@ -1911,7 +1911,7 @@
             "name": "Do you supply resin for condensate polishing?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes - AGRION MB-1151 mixed bed polishes returning condensate to very low conductivity, removing corrosion products and dissolved ions before they reach the boiler."
+              "text": "Yes — AGRION MB-1151 mixed bed polishes returning condensate to very low conductivity, removing corrosion products and dissolved ions before they reach the boiler."
             }
           },
           {
@@ -1927,7 +1927,7 @@
             "name": "Can you match the resin our power plant currently runs?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "In most cases yes. Match on resin type, ionic form, capacity and bead size and an AGRION grade drops into the same duty. Send your current grade or datasheet and we'll confirm the equivalent."
+              "text": "In most cases yes. Match on resin type, ionic form, capacity and bead size and an AGRION grade drops into the same duty. Send your current grade or datasheet and we’ll confirm the equivalent."
             }
           }
         ]

@@ -12,6 +12,7 @@ import {
   industrySeoByPath,
 } from "./industry";
 import { productSeo, productSeoByPath } from "./productSeo";
+import { qualityFaqs, serviceAreaFaqs } from "./pageFaqs";
 import resourcesSeo from "./resourcesSeo";
 import {
   ORGANIZATION,
@@ -149,6 +150,11 @@ const SCHEMAS_BY_PATH = {
 };
 
 const FAQ_PENDING = new Set(industryFaqPendingApproval);
+const FAQS_BY_PATH = {
+  "/manufacturers-in-india": aboutSeo.faqs,
+  "/service-area": serviceAreaFaqs,
+  "/quality-compliance": qualityFaqs,
+};
 
 export const NOT_FOUND_SEO = {
   title: "Page Not Found | Toyota Chemical Industries",
@@ -226,6 +232,7 @@ export function resolveRouteJsonLd(pathname) {
   }
 
   const url = path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`;
+  const faqItems = FAQS_BY_PATH[path];
   return {
     "@context": "https://schema.org",
     "@graph": [
@@ -242,6 +249,20 @@ export function resolveRouteJsonLd(pathname) {
         publisher: { "@id": ORGANIZATION_ID },
         inLanguage: "en-IN",
       },
+      ...(faqItems
+        ? [
+            {
+              "@type": "FAQPage",
+              "@id": `${url}#faq`,
+              isPartOf: { "@id": `${url}#webpage` },
+              mainEntity: faqItems.map(({ question, answer }) => ({
+                "@type": "Question",
+                name: question,
+                acceptedAnswer: { "@type": "Answer", text: answer },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 }

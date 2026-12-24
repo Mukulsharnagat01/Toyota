@@ -264,6 +264,4 @@ export const industryFaqsByPath = Object.fromEntries(
   }),
 );
 
-export const industryFaqPendingApproval = [
-  "/industries/power-thermal-industries",
-];
+export const industryFaqPendingApproval = [];

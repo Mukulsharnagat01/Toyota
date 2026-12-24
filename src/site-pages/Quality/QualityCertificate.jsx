@@ -5,14 +5,13 @@ import { Link } from "@/components/common/NextRouter";
 // import certificated2 from "../../../assets/images/iso-14001-2015-certificate.jpg";
 
 import SafeImage from "../../components/common/SafeImage";
+import { qualityFaqs } from "../../seo/pageFaqs";
 
 const CERTIFICATE_IMAGES = {
   // Put your own certificate images inside: public/images/certificates/
   iso9001: "/iso-9001-2015-certificate.jpg",
   iso14001: "/iso-14001-2015-certificate.jpg",
 };
-
-const FAQ_ITEMS = [{"question": "Which certifications does Toyota Chemical Industries hold?", "answer": "ISO 9001:2015 for quality management and ISO 14001:2015 for environmental management, both independently certified."}, {"question": "What do the certifications cover?", "answer": "The manufacture of ion exchange resins — cation, anion, mixed bed and water treatment products — at our own plant in GIDC Vapi, Gujarat."}, {"question": "Can I get a copy of the certificates?", "answer": "Yes. Signed copies are issued on request to buyers, OEM partners, consultants and auditors. Contact us and we will share them."}, {"question": "What is tested on each batch of resin?", "answer": "Key properties including bead size, total exchange capacity and sieve analysis are checked and recorded, and reflected in the technical data sheet supplied with the grade."}, {"question": "Do you provide a technical data sheet with every grade?", "answer": "Yes. Each grade is supplied with a technical data sheet covering its key specifications, so an engineer can confirm the grade matches the resin currently in the vessel."}, {"question": "Can we audit your plant before approving you as a supplier?", "answer": "Yes. Buyers, OEM partners and consultants are welcome to visit the GIDC Vapi facility and see the process and quality laboratory. Contact us to arrange it."}];
 
 export default function QualityCertifications() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -101,7 +100,7 @@ html{scroll-behavior:smooth}
         <section className="py-14 bg-white border-b border-line" id="faq">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center space-y-2 mb-9"><span className="font-mono text-[10px] uppercase tracking-widest text-amber font-bold">// FAQ</span><h2 className="font-serif text-2xl sm:text-3xl font-bold text-navy">Frequently Asked Questions</h2></div>
-            <div className="space-y-2.5">{FAQ_ITEMS.map((item,index)=><div key={item.question} className={`border border-line bg-ice/40 transition-all ${openFaq===index ? "shadow-tech" : ""}`}><button type="button" aria-expanded={openFaq===index} onClick={()=>setOpenFaq(openFaq===index?-1:index)} className="w-full text-left px-4 py-3.5 sm:px-5 sm:py-4 flex items-center justify-between gap-4 font-serif font-bold text-base sm:text-[17px] text-navy"><span>{item.question}</span><span className={`font-mono text-lg text-blue transition-transform ${openFaq===index ? "rotate-[45deg] text-amber" : ""}`}>+</span></button><div className={`accordion-content px-4 sm:px-5 pb-4 text-slate-600 text-sm leading-relaxed border-t border-line pt-3 ${openFaq===index ? "active-content" : ""}`}>{item.answer}</div></div>)}</div>
+            <div className="space-y-2.5">{qualityFaqs.map((item,index)=><div key={item.question} className={`border border-line bg-ice/40 transition-all ${openFaq===index ? "shadow-tech" : ""}`}><button type="button" aria-expanded={openFaq===index} onClick={()=>setOpenFaq(openFaq===index?-1:index)} className="w-full text-left px-4 py-3.5 sm:px-5 sm:py-4 flex items-center justify-between gap-4 font-serif font-bold text-base sm:text-[17px] text-navy"><span>{item.question}</span><span className={`font-mono text-lg text-blue transition-transform ${openFaq===index ? "rotate-[45deg] text-amber" : ""}`}>+</span></button><div className={`accordion-content px-4 sm:px-5 pb-4 text-slate-600 text-sm leading-relaxed border-t border-line pt-3 ${openFaq===index ? "active-content" : ""}`}>{item.answer}</div></div>)}</div>
           </div>
         </section>
 
