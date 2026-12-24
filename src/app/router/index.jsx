@@ -1,42 +1,79 @@
 "use client";
 
-import About from "../../site-pages/About/About";
-import Servicearea from "../../site-pages/About/Servicearea";
-import Applications from "../../site-pages/Applications/Applications";
-import BoilerFeedWater from "../../site-pages/Applications/BoilerFeedWater";
-import DealkalisationResin from "../../site-pages/Applications/DealkalisationResign";
-import DMPlantResin from "../../site-pages/Applications/DMPlantresign";
-import MixedBedCondensatePolishing from "../../site-pages/Applications/MixedBedCondensate";
-import ETPWastewaterTreatment from "../../site-pages/Applications/WasteWater";
-import WaterSoftening from "../../site-pages/Applications/WaterSoftening";
-import Blog from "../../site-pages/Blog/Blog";
-import BlogPost from "../../site-pages/Blog/BlogPost";
-import Contact from "../../site-pages/Contact/Contact";
-import Home from "../../site-pages/Home/Home";
-import ChemicalIndustries from "../../site-pages/Industries/Chemical";
-import FoodBeverage from "../../site-pages/Industries/Foodbeverages";
-import Industries from "../../site-pages/Industries/Industries";
-import PaperPulp from "../../site-pages/Industries/Paperpup";
-import PowerThermalPlants from "../../site-pages/Industries/Powerthermalplant";
-import SugarProcessing from "../../site-pages/Industries/Sugar";
-import TextileDye from "../../site-pages/Industries/Textile";
-import {
-  LegalNotice,
-  Partners,
-  PrivacyPolicy,
-  Resources,
-  Sustainability,
-} from "../../site-pages/Info/InfoPages";
-import NotFound from "../../site-pages/NotFound/NotFound";
-import Anion from "../../site-pages/Products/Anion";
-import Cation from "../../site-pages/Products/Cationanion";
-import Mixedbed from "../../site-pages/Products/Mixedbed";
-import Product from "../../site-pages/Products/Product";
-import Specialty from "../../site-pages/Products/Specialty";
-import Watersoftener from "../../site-pages/Products/Watersoftener";
-import QualityCertificate from "../../site-pages/Quality/QualityCertificate";
+import dynamic from "next/dynamic";
+
 import { INDUSTRY_PATH, PRODUCT_PATH } from "../../config/routes";
 import MainLayout from "../../components/layout/MainLayout";
+
+const About = dynamic(() => import("../../site-pages/About/About"));
+const Servicearea = dynamic(() => import("../../site-pages/About/Servicearea"));
+const Applications = dynamic(
+  () => import("../../site-pages/Applications/Applications"),
+);
+const BoilerFeedWater = dynamic(
+  () => import("../../site-pages/Applications/BoilerFeedWater"),
+);
+const DealkalisationResin = dynamic(
+  () => import("../../site-pages/Applications/DealkalisationResign"),
+);
+const DMPlantResin = dynamic(
+  () => import("../../site-pages/Applications/DMPlantresign"),
+);
+const MixedBedCondensatePolishing = dynamic(
+  () => import("../../site-pages/Applications/MixedBedCondensate"),
+);
+const ETPWastewaterTreatment = dynamic(
+  () => import("../../site-pages/Applications/WasteWater"),
+);
+const WaterSoftening = dynamic(
+  () => import("../../site-pages/Applications/WaterSoftening"),
+);
+const Blog = dynamic(() => import("../../site-pages/Blog/Blog"));
+const BlogPost = dynamic(() => import("../../site-pages/Blog/BlogPost"));
+const Contact = dynamic(() => import("../../site-pages/Contact/Contact"));
+const Home = dynamic(() => import("../../site-pages/Home/Home"));
+const ChemicalIndustries = dynamic(
+  () => import("../../site-pages/Industries/Chemical"),
+);
+const FoodBeverage = dynamic(
+  () => import("../../site-pages/Industries/Foodbeverages"),
+);
+const Industries = dynamic(() => import("../../site-pages/Industries/Industries"));
+const PaperPulp = dynamic(() => import("../../site-pages/Industries/Paperpup"));
+const PowerThermalPlants = dynamic(
+  () => import("../../site-pages/Industries/Powerthermalplant"),
+);
+const SugarProcessing = dynamic(
+  () => import("../../site-pages/Industries/Sugar"),
+);
+const TextileDye = dynamic(() => import("../../site-pages/Industries/Textile"));
+const LegalNotice = dynamic(() =>
+  import("../../site-pages/Info/InfoPages").then((module) => module.LegalNotice),
+);
+const Partners = dynamic(() =>
+  import("../../site-pages/Info/InfoPages").then((module) => module.Partners),
+);
+const PrivacyPolicy = dynamic(() =>
+  import("../../site-pages/Info/InfoPages").then((module) => module.PrivacyPolicy),
+);
+const Resources = dynamic(() =>
+  import("../../site-pages/Info/InfoPages").then((module) => module.Resources),
+);
+const Sustainability = dynamic(() =>
+  import("../../site-pages/Info/InfoPages").then((module) => module.Sustainability),
+);
+const NotFound = dynamic(() => import("../../site-pages/NotFound/NotFound"));
+const Anion = dynamic(() => import("../../site-pages/Products/Anion"));
+const Cation = dynamic(() => import("../../site-pages/Products/Cationanion"));
+const Mixedbed = dynamic(() => import("../../site-pages/Products/Mixedbed"));
+const Product = dynamic(() => import("../../site-pages/Products/Product"));
+const Specialty = dynamic(() => import("../../site-pages/Products/Specialty"));
+const Watersoftener = dynamic(
+  () => import("../../site-pages/Products/Watersoftener"),
+);
+const QualityCertificate = dynamic(
+  () => import("../../site-pages/Quality/QualityCertificate"),
+);
 
 const PAGE_BY_PATH = {
   "/": Home,

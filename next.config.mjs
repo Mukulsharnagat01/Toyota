@@ -6,7 +6,7 @@ const compatibilityRedirects = {
   "/contact.html": "/contact",
   "/blog.html": "/blog",
   "/manufacturers-in-india.html": "/manufacturers-in-india",
-  "/news.html": "/news",
+  "/news.html": "/blog",
   "/product": "/products",
   "/Product": "/products",
   "/Product/cation": "/products/cation-exchange-resins",

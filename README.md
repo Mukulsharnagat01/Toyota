@@ -1,9 +1,8 @@
 # Toyota Chemical Industries — Next.js
 
-This is the Next.js App Router version of the Toyota Chemical Industries
-website. The original Vite/React application remains in the repository root.
-The pages, components, images, SEO configuration, and public assets have been
-copied into this folder so the two applications can be developed independently.
+This repository contains the Toyota Chemical Industries website built with the
+Next.js App Router. Its React page components, routing, metadata, SEO schemas,
+and public assets are maintained together in this project.
 
 ## Requirements
 
@@ -25,9 +24,21 @@ npm run start
 ```
 
 The site uses Next.js App Router for URL handling and metadata, React 19 for
-interactive components, and Tailwind CSS 4 for styling. Set
-`NEXT_PUBLIC_SITE_URL` when deploying to a different canonical domain; the
-default is `https://www.toyotachemicals.co.in`.
+interactive components, and Tailwind CSS 4 for styling. The default canonical domain is `https://www.toyotachemicals.co.in`. If you
+deploy under a different domain, set `NEXT_PUBLIC_SITE_URL` and update
+`public/robots.txt` and `public/sitemap.xml` to match.
+
+## Production checks
+
+```powershell
+npm run lint
+npm run check:urls
+npm run build
+npm run start
+```
+
+Deploy this project to a Node.js-compatible host. The App Router build uses a
+server-rendered catch-all route, so it is not a static-only `out/` deployment.
 
 The canonical product and industry routes, legacy URL redirects, product data
 sheets, robots file, sitemap, verification file, certificates, and
